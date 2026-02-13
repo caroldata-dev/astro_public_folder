@@ -1,0 +1,471 @@
+@import url("https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;1,400;1,500&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+
+a:link,a:visited {
+    text-decoration: none !important;
+    color:black;
+}
+a:hover {
+    color:#fe870a  !important;
+}
+
+nav {
+  height: 100px;
+  top: 0;
+  left: 0;
+  padding: 15px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+nav ul li {
+  display: inline-block;
+  list-style: none;
+  margin: 5px 25px;
+  color: light rgb(171, 166, 166);
+  font-family: "Lato", sans-serif;
+  color: rgb(192, 187, 187);
+  font-weight: 600;
+  font-size: 18px;
+  font-style: normal;
+  line-height: 22px;
+}
+ul {
+  margin: 5px 25px;
+  right: 190px;
+  top: 6%;
+  width: 100%;
+}
+
+nav img {
+  height: 80px;
+  width: 80px;
+}
+
+nav button {
+  height: 55px;
+  width: 170px;
+  background-color: #fe870a;
+  border: none;
+  border-radius: 8px;
+  font-family: "Poppins" sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: white;
+}
+.img-one {
+  position: absolute;
+  right: 0px;
+  bottom: 210px;
+}
+
+.img-two {
+  position: absolute;
+  right: 0px;
+  bottom: 113px;
+}
+.img-three {
+  position: absolute;
+  right: 40px;
+  left: 769px;
+  bottom: 1px;
+}
+.left-one {
+  position: absolute;
+  left: -80px;
+  top: 47px;
+  height: 200px;
+}
+.left-two {
+  position: absolute;
+  left: -94px;
+  height: 289px;
+}
+.left-three {
+  position: absolute;
+  left: -11px;
+  top: 141px;
+}
+
+.first-sec {
+  height: 200px;
+  background-image: url(https://collabdoor.com/public/front_img/page-title.png);
+  background-size: contain;
+  position: relative;
+  width: 100%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.first-sec h1 {
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 50px;
+}
+.first-sec button {
+  width: 258px;
+  height: 45px;
+
+  background: rgba(255, 255, 255, 0.235);
+  border-radius: 100px;
+  border: none;
+  margin-top: 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.first-sec button p {
+  font-weight: bold;
+  color: #fe870a;
+  font-size: 18px;
+}
+.first-sec button h6 {
+  color: white;
+
+  font-size: 18px;
+}
+.new-kundli {
+  width: 100%;
+  background-image: url(https://collabdoor.com/public/front_img/Horoscope-back.png);
+  background-size: cover;
+  position: relative;
+}
+
+.rashi-box {
+  height: 60%;
+  width: 100%;
+  display: flex;
+  text-align: center;
+  flex-direction: column;
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+}
+.first-box {
+  height: 30%;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.box-one {
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width: 172.76px;
+  height: 174px;
+  border: 1px solid #efefef;
+  background: #ffffff;
+  margin-bottom: 2rem;
+  border-radius: 10px;
+}
+
+.box-one:hover{
+border: 2px solid #fe870a;
+color:#fe870a;
+}
+.box-one-div {
+  width: 59.92px;
+  height: 60px;
+
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom:1rem;
+}
+.box-one:hover + .box-one-div{
+
+border: 2px solid #fe870a;
+}
+.box-one h1 {
+  width: 48.93px;
+  height: 27px;
+  left: 63.74px;
+  top: 90px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 27px;
+}
+.daily-horoscope {
+  height: 300px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+.heading-btn {
+  height: 50%;
+  width: 70%;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn-sec {
+  height: 50%;
+  width: 90%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+.heading-btn h1 {
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 45px;
+  line-height: 120%;
+  /* identical to box height, or 54px */
+
+  text-align: center;
+  text-transform: capitalize;
+
+  color: #000000;
+}
+.btn-first {
+  width: 145px;
+  height: 55px;
+  background: #fe870a;
+  box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.05);
+  border-radius: 30px;
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  border: none;
+  text-transform: capitalize;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+
+  color: #ffffff;
+}
+button img {
+  height: 23px;
+}
+.btn-second {
+  width: 199px;
+  height: 55px;
+  background: #ffffff;
+  border: 1px solid #efefef;
+  border-radius: 30px;
+
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+
+  text-transform: capitalize;
+
+  color: #fe870a;
+}
+.btn-third {
+  width: 199px;
+  height: 55px;
+  background: #ffffff;
+  border: 1px solid #efefef;
+  border-radius: 30px;
+
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+
+  text-transform: capitalize;
+
+  color: #fe870a;
+}
+.btn-fourth {
+  width: 199px;
+  height: 55px;
+  background: #ffffff;
+  border: 1px solid #efefef;
+  border-radius: 30px;
+
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+
+  text-transform: capitalize;
+
+  color: #fe870a;
+}
+.btn-fifth {
+  width: 146px;
+  height: 55px;
+  background: #ffffff;
+  border: 1px solid #efefef;
+  border-radius: 30px;
+
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 600;
+  font-size: 24px;
+  line-height: 29px;
+  /* identical to box height */
+
+  text-transform: capitalize;
+
+  color: #fe870a;
+}
+.container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  flex-direction: column;
+}
+.today-horoscope {
+  width: 90%;
+  text-align: center;
+}
+.today-horoscope h3 {
+  font-family: "Lato" sans-serif;
+  font-style: normal;
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 150%;
+  /* identical to box height, or 42px */
+
+  text-align: left;
+  text-transform: capitalize;
+
+  color: #000000;
+}
+
+.horo_list{
+    text-align: left;
+    letter-spacing: 0.1rem;
+    line-height: 2rem;
+}
+.today-horoscope p {
+  font-family: "Poppins" sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 24px;
+  letter-spacing: 0.6px;
+  margin-top: 30px;
+  color: rgba(0, 0, 0, 0.8);
+  text-align: justify;
+}
+.footers {
+  height: 500px;
+  width: 100%;
+  background-color: black;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+}
+.footer-first-div {
+  width: 434px;
+  height: 128px;
+}
+.footer-first-div p {
+  color: white;
+}
+.footer-second-div {
+  width: 115px;
+  height: 259px;
+}
+.footers img {
+  margin-top: -300px;
+  margin-right: -200px;
+}
+.footers ul li {
+  color: white;
+  list-style: none;
+  margin-left: -50px;
+  margin-top: 22px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  font-style: normal;
+  font-weight: 700;
+  font-size: 20px;
+}
+.footer-third-div {
+  width: 105px;
+  height: 216px;
+  margin-top: -35px;
+}
+.footer-four-div {
+  width: 272px;
+  height: 203px;
+  margin-top: -35px;
+}
+.our-ul {
+  margin-left: -50px;
+  width: 64px;
+  height: 2px;
+  border-bottom: 2px solid red;
+  border: 2px solid #fe870a;
+}
+.footer-first-div p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+@media (max-width: 991px) {
+  nav ul li {
+    display: none;
+  }
+  .first-sec {
+    width: 100%;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: auto;
+  }
+  .first-sec :no-button .img-one {
+    display: none;
+  }
+
+  .img-two {
+    display: none;
+  }
+  .img-three {
+    display: none;
+  }
+}
+@media (max-width: 767px) {
+  .first-sec {
+    width: 100%;
+  }
+}
+@media (max-width: 767px) {
+  .first-sec {
+    width: 100%;
+  }
+}
